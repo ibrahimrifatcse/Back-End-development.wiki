@@ -1,5 +1,4 @@
-#  Practicing control flow and loops
-## Controlling loops
+#   Controlling loops
 So far, you have only looped over sequences based on the length of the data you wanted to iterate over. In many cases, this is not necessary and depending on the amount of the data it can also be quite costly. You'll now examine how you can control the flow of the loop and exit out when a specific condition is met. You will also look at control statements such as break, continue and pass. 
 
 ## If else
