@@ -16,6 +16,17 @@ list1.insert(len(list1),9)
 
 print(list1,sep="")
 
+
+#  example :
+employee_list = [{"id":12345,"name":"ibrahim rifat",'dprt':"cse"},{'id':1236,'name':'tanveer','dprt':'cse'}]
+
+def get_employee(id):
+    for employee in employee_list:
+        if employee['id'] == id:
+           return employee
+    
+print(get_employee(12345))
+
 # if I want add anything else in list at any time I can use append
 
 list1.append(100);
