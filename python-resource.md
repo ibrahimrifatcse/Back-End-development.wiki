@@ -8,3 +8,10 @@ Check out W3Scools to learn more about Conditional Operators:
 
 Learn more about conditional statements at the Real Python website:
 [realpython.com](https://realpython.com/python-conditional-statements/)
+
+python data structure
+[python data structure](https://docs.python.org/3/tutorial/datastructures.html/)
+
+
+python data structure
+[python data structure](https://realpython.com/python-data-structures/)
