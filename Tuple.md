@@ -1,4 +1,5 @@
-`my_tuple = (1,'string',3,4,True)
+'''python
+my_tuple = (1,'string',3,4,True)
 print(*my_tuple)
 print(my_tuple)
 print(my_tuple[4])
@@ -11,4 +12,4 @@ print(my_tuple.index('string'))
 print(my_tuple.index(4))
 
 # tuple object does not support item assignment 
-# my_tuple[0] = 3`
+# my_tuple[0] = 3
