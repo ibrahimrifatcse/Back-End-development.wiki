@@ -20,54 +20,59 @@ print(len([1, 2, 3]))  # len() is a built-in function to get the length of a lis
 ```markdown
 ## Global Scope
 
-```python
-# Global scope example
-global_var = 10
+def get_total(a, b):
+    #enclosed variable declared inside a function
+    total = a + b
 
-def my_function():
-    global global_var
-    global_var += 5
+    def double_it():
+        #local variable
+        double = total * 2
+        print(double)
 
-print(global_var)  # Output: 10
-my_function()
-print(global_var)  # Output: 15
+    double_it()
+    #double variable will not be accessible
+    #print(double)
+
+    return total
+    
+get_total(3,4)
+
 
 
 
 3. **Enclosing Scope:**
 
-```markdown
-## Enclosing Scope
+def get_total(a, b):
+    #enclosed variable declared inside a function
+    total = a + b
 
-```python
-# Enclosing scope example
-def outer_function():
-    x = 10
+    def double_it():
+        #local variable
+        double = total * 2
+        print(double)
 
-    def inner_function():
-        nonlocal x
-        x += 5
-        print("Inner x:", x)
+    double_it()
+    #double variable will not be accessible
+    #print(double)
 
-    inner_function()
-    print("Outer x:", x)
+    return total
+    
+get_total(3,4)
 
-outer_function()
 
 
 
 
 4. **Local Scope:**
 
-```markdown
-## Local Scope
+def get_total(a, b):
+    #local variable declared inside a function
+    total = a + b;
+    return total
 
-```python
-# Local scope example
-def my_function():
-    local_var = 20
-    print(local_var)
+print(get_total(5, 2))
+7
 
-my_function()  # Output: 20
-# print(local_var)  # This will raise an error since local_var is not accessible outside the function.
-
+# Accessing variable outside of the function:
+print(5)
+#NameError: name 'total' is not defined
