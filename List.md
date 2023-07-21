@@ -1,4 +1,4 @@
-`
+```python
 
 #we can store any kind of data type in list
 list1 = [1,3,4,5,6,]
