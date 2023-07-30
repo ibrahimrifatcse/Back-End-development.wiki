@@ -1,4 +1,4 @@
-# Procedural Programming in Python - Enhance Note
+# Procedural Programming in Python - 
 
 ## Introduction
 Developers have the freedom to structure their code in various ways. Python supports multiple programming models or paradigms, such as object-oriented, procedural, and functional programming. In this note, we will focus on **procedural programming**, which involves writing step-by-step instructions for the program to execute. It serves as a crucial foundation for understanding object-oriented programming, making it essential for new developers to learn.
