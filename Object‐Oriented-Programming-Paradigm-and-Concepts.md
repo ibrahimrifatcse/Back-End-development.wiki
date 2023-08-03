@@ -1,4 +1,4 @@
-Note for GitHub Wiki - Object-Oriented Programming Paradigm and Concepts
+
 
 ## Object-Oriented Programming Paradigm and Concepts
 
