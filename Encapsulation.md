@@ -8,7 +8,6 @@ Encapsulation is a way to restrict the direct access to some components of an ob
 * In object-oriented computer programming (OOP) languages, the notion of encapsulation (or OOP Encapsulation) refers to the bundling of data, along with the methods that operate on that data, into a single unit.
 * Containers are just one example of encapsulation in coding where data and methods are bundled together into a single package.
 * A key benefits to hiding information about attributes and methods using encapsulation in programming is that it prevents other developers from writing scripts or APIs that use your code.
-* Sumo Logic complements your existing cyber security measure with cutting-edge threat detection and security analytics powered by artificial intelligence.
 
 
  ###  Benefits of encapsulation programming
