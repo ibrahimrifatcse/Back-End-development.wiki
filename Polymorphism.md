@@ -6,7 +6,6 @@ Polymorphism is a feature of object-oriented programming languages that allows a
 * Polymorphism is a feature of object-oriented programming languages that allows a specific routine to use variables of different types at different times.
 * Polymorphism in programming gives a program the ability to redefine methods for derived classes.
 * Five different types of polymorphism that are commonly used in various programming languages are Ad-hoc, Parametric, Subtyping, Row, and Polytypism.
-* Sumo Logic helps enterprise organizations detect malware and other unwanted intrusions with behavior-based threat detection techniques that are more well-suited to detecting polymorphic malware than traditional signature-based detection methods.
 
 ####  Types of polymorphism: Examples and problems
 Polymorphism is one of the core characteristics of any object-oriented programming language. Languages such as Ruby, Java, C++, and Python all support polymorphism. Polymorphic code allows a program to process objects differently depending on their data type or class, with the ability to redefine methods for derived classes. Here are some of the most common examples used to illustrate polymorphism in computer science.
