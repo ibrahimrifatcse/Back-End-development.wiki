@@ -24,6 +24,42 @@ In simple inheritance, a method is first searched in the current class and then 
 - Monotonicity: Inherited properties can't skip over direct parent classes.
 - Local-first: Methods of the local class are visited before superclasses.
 - Depth-First Search (DFS): Old-style classes used DFS algorithm; Python 3 introduced C3 Linearization.
+**The MRO Process:**
+
+As class hierarchies grow intricate, MRO becomes crucial. Python employs the C3 Linearization algorithm for MRO in new-style classes, ensuring properties are inherited correctly. Let's dive into the C3 rules:
+
+1. **Monotonicity**: Inherited properties adhere to monotonicity—skipping over direct parent classes is prohibited.
+2. **Follow Inheritance Graph**: MRO follows the inheritance graph of the class.
+3. **Visit Super Class After Local Class**: Methods of the local class are visited before superclasses.
+
+**Illustrating C3 Linearization:**
+
+Consider an example:
+
+```python
+class A:
+    def method(self):
+        print("A's method")
+
+class B(A):
+    def method(self):
+        print("B's method")
+
+class C(A):
+    def method(self):
+        print("C's method")
+
+class D(B, C):
+    pass
+
+instance = D()
+instance.method()  # Output: B's method
+```
+
+In this example, class `D` inherits from both `B` and `C`. MRO follows: D -> B -> C -> A. Thus, `D`'s method resolution selects `B`'s method.
+
+
+
 
 **Exploring MRO:**
 
@@ -37,4 +73,6 @@ Understanding MRO helps us predict method and attribute inheritance, especially 
 
 In summary, MRO is a powerful tool that simplifies the process of method and attribute resolution in complex class hierarchies. It's essential knowledge for anyone working with inheritance in Python.
 
-#PythonProgramming #Inheritance #MethodResolutionOrder #ObjectOrientedProgramming
+
+
+ 
