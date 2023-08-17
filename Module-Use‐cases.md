@@ -1,57 +1,84 @@
- 
-
 ---
 
 ## Modules, Libraries, and Packages
 
-**Modules** and **packages** can be easily confused because of their similarities, but there are a few key differences between them. Both are essential concepts in Python's modular programming approach.
+**Modules** and **packages** can easily be confused because of their similarities, but there are a few differences. Modules are similar to files, while packages are like directories that contain different files. Modules are generally written in a single file, but that's more of a practice than a definition. 
 
-### Modules
+Packages are essentially a type of module. Any module that contains the `__path__` definition is a package. Packages, when viewed as a directory, can contain sub-packages and other modules. Modules, on the other hand, can contain classes, functions, and data members just like any other Python file.
 
-Modules are similar to files and are often used to organize code in a structured manner. A module is essentially a Python file containing definitions and statements. It can include functions, classes, and variables. Modules allow you to group related code together, making your codebase more organized and easier to maintain.
+**Library** is a term that's used interchangeably with imported packages. But in general practice, it refers to a collection of packages.
 
-### Packages
+Despite the differences between modules, packages, and libraries, you can import any of them using import statements.
 
-Packages are a way of organizing related modules into a hierarchical structure. Think of packages as directories that contain multiple modules. A package must include a special file called `__init__.py` to be recognized as a package. Packages allow for better organization of code and prevent naming conflicts between modules.
+Third-party package add-ons of Python can be found in the Python Package Index. To install packages that aren't a part of the standard library, programmers use 'pip' (package installer for Python). It is installed with Python by default. To use pip, you need to be familiar with either the terminal if you're using a Mac or the command line interface if you're using Windows.
 
-### Libraries
+Alternatively, you can also use the terminal window present inside your IDE. When you are using the command line or terminal, you must make sure that you are installing packages in the same Python interpreter that you are working with inside your IDE.
 
-A **library** is a collection of modules and packages. It's a reusable collection of code that provides functionality that can be used in various projects. In practice, the terms "library" and "package" are often used interchangeably.
+While pip usually comes installed with Python by default, it might be necessary to check the status of pip installation. If you're using a Mac, run the following command in the terminal:
 
-#### Importing Modules, Libraries, and Packages
+```bash
+python -m ensurepip --upgrade
+```
 
-Python provides the `import` statement to import modules, libraries, and packages into your code. This allows you to use the functionality they provide. For example:
+If you're using Windows, you run the following command:
+
+```bash
+py -m ensurepip --upgrade
+```
+
+Once you verify its installation, you can install packages using pip on your machine.
+
+The standard format for using pip command on MacOS is:
+
+```bash
+python3 -m pip install "SomeProject"
+```
+
+In the case of Windows, it is:
+
+```bash
+py -m pip install "SomeProject"
+```
+
+Let's examine an example. If you want to install a third-party package such as 'requests', you run the following command on a Mac:
+
+```bash
+python3 -m pip install requests
+```
+
+For Windows, you'd run this one:
+
+```bash
+py -m pip install requests
+```
+
+Note: Package names as well as the command line or terminal are case-sensitive.
+
+Once you have installed the package, you will be able to use the package directly inside your Python code. This is a one-time installation, and the package will be present as a part of your Python interpreter until you choose to uninstall it.
+
+The packages that you can install often have a number of classes, functions, sub-packages, and members. These can be understood by using the package and finding examples that other programmers have posted on different websites. This will give you a better understanding of what functionality within that package needs more attention than others.
+
+Additionally, it is also a good practice to look up the documentation of the packages. In some cases, you can use the Python Package Index (PyPI) website. In other cases, the packages are built and maintained by open-source communities, and you can find their information on a standalone website created for it or on a version control system such as GitHub. Documentation in most of the popular Python libraries today is pretty elaborate and should have good examples to get you started.
+
+**Sub-packages**
+
+If we are to assume that packages are similar to a folder or directory in our operating system, then the package can also contain other directories. Packages, both built-in and user-defined, can contain other folders within them that need to be accessed. These are named sub-packages. You use dot-notation to access sub-packages within a package you have imported. For example, in a package such as `matplotlib`, the contents that are used most commonly are present inside the subpackage `pyplot`. `Pyplot` eventually may consist of various functions and attributes.
+
+The code for importing a sub-package is:
 
 ```python
-import module_name
-import package_name.module_name
+import matplotlib.pyplot
 ```
 
-### Third-Party Packages and Libraries
+To make it even more convenient, it is often imported using an alias. So more commonly, you will come across code such as:
 
-Python's standard library is vast and includes many built-in modules and packages. However, you can also extend Python's capabilities by using third-party packages and libraries. These are developed and maintained by the community and provide additional functionality not available in the standard library.
-
-To install third-party packages, you can use the `pip` tool, which is Python's package installer. It allows you to easily install, update, and manage packages.
-
-#### Installing Packages with pip
-
-To install a package using `pip`, open your terminal or command prompt and run:
-
-```bash
-pip install package_name
+```python
+import matplotlib.pyplot as plt
 ```
 
-For example:
+You could use any other word as an alias instead of `plt`, but it is a common convention.
 
-```bash
-pip install requests
-```
-
-#### Exploring Packages and Documentation
-
-Packages often consist of sub-packages and various modules. You can explore the structure of a package's contents by checking its documentation or module index. It's a good practice to read the official documentation of the packages you use, as it provides detailed information about their functionalities and usage.
-
-Documentation for popular packages is usually available on the Python Package Index (PyPI) website or on the package's own website or repository.
+You can explore the directory structure of such packages usually by searching for the module index of that package.
 
 ---
- 
+
